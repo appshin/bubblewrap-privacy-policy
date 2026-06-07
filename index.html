@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>뽁뽁이 BubblePop! — 개인정보처리방침</title>
+<style>
+  :root {
+    --pink: #FF6B9D;
+    --pink-light: #FFF0F6;
+    --dark: #1a1a2e;
+    --text: #333;
+    --muted: #666;
+    --border: #eee;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+    background: #fafafa;
+    color: var(--text);
+    line-height: 1.8;
+  }
+  header {
+    background: linear-gradient(135deg, #FF9EC7, #FF6B9D, #E8437A);
+    padding: 40px 20px 30px;
+    text-align: center;
+    color: white;
+  }
+  header h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; }
+  header p  { font-size: 14px; opacity: 0.85; margin-top: 6px; }
+
+  .lang-bar {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    display: flex; gap: 8px; flex-wrap: wrap; justify-content: center;
+  }
+  .lang-btn {
+    padding: 5px 14px; border-radius: 20px; border: 1.5px solid var(--pink);
+    background: white; color: var(--pink); font-size: 13px; cursor: pointer;
+    transition: all 0.2s;
+  }
+  .lang-btn:hover, .lang-btn.active {
+    background: var(--pink); color: white;
+  }
+
+  .container { max-width: 780px; margin: 0 auto; padding: 32px 20px 60px; }
+
+  .section {
+    background: white; border-radius: 12px; border: 1px solid var(--border);
+    padding: 24px 28px; margin-bottom: 16px;
+  }
+  .section h2 {
+    font-size: 16px; font-weight: 700; color: var(--pink);
+    margin-bottom: 12px; display: flex; align-items: center; gap: 8px;
+  }
+  .section p  { font-size: 14px; color: var(--text); margin-bottom: 8px; }
+  .section ul { padding-left: 20px; font-size: 14px; }
+  .section ul li { margin-bottom: 4px; }
+
+  .highlight {
+    background: var(--pink-light); border-left: 4px solid var(--pink);
+    padding: 12px 16px; border-radius: 0 8px 8px 0;
+    font-size: 13px; color: #c0306a; margin: 10px 0;
+  }
+  .updated {
+    text-align: center; font-size: 13px; color: var(--muted); margin-top: 32px;
+  }
+
+  /* 언어별 섹션 */
+  .lang-section { display: none; }
+  .lang-section.active { display: block; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🫧 뽁뽁이 BubblePop!</h1>
+  <p>개인정보처리방침 · Privacy Policy · プライバシーポリシー · 隐私政策 · Política de Privacidad</p>
+</header>
+
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="showLang('ko')">🇰🇷 한국어</button>
+  <button class="lang-btn" onclick="showLang('en')">🇺🇸 English</button>
+  <button class="lang-btn" onclick="showLang('ja')">🇯🇵 日本語</button>
+  <button class="lang-btn" onclick="showLang('zh')">🇨🇳 中文</button>
+  <button class="lang-btn" onclick="showLang('es')">🇪🇸 Español</button>
+</div>
+
+<div class="container">
+
+<!-- ═══════════════════════════════════════════════════════ 한국어 -->
+<div id="lang-ko" class="lang-section active">
+
+  <div class="section">
+    <h2>📋 개인정보처리방침</h2>
+    <p><strong>뽁뽁이(BubblePop!)</strong> (이하 "앱")은 사용자의 개인정보를 소중히 여깁니다. 본 방침은 앱이 수집하는 정보와 사용 방법을 설명합니다.</p>
+    <p><strong>개발자:</strong> 신욱중 (Kowoo Co., Ltd.)<br>
+    <strong>패키지명:</strong> com.androidshin.bubblewrap<br>
+    <strong>연락처:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>📊 수집하는 정보</h2>
+    <p>본 앱은 다음과 같은 정보를 수집할 수 있습니다:</p>
+    <ul>
+      <li><strong>광고 식별자(GAID):</strong> Google AdMob을 통한 광고 제공을 위해 사용</li>
+      <li><strong>기기 정보:</strong> Android 버전, 기기 모델 (광고 최적화 목적)</li>
+      <li><strong>게임 데이터:</strong> 점수, 스테이지, 설정 값 (기기 내 로컬 저장, 서버 미전송)</li>
+      <li><strong>앱 사용 데이터:</strong> 광고 노출·클릭 통계 (AdMob 자동 수집)</li>
+    </ul>
+    <div class="highlight">⚠️ 본 앱은 이름, 이메일, 전화번호, 위치 정보 등 민감한 개인정보를 수집하지 않습니다.</div>
+  </div>
+
+  <div class="section">
+    <h2>📱 앱 권한</h2>
+    <ul>
+      <li><strong>인터넷 (INTERNET):</strong> 광고 로드 및 리더보드 기능</li>
+      <li><strong>네트워크 상태 (ACCESS_NETWORK_STATE):</strong> 연결 상태 확인</li>
+      <li><strong>진동 (VIBRATE):</strong> 게임 햅틱 피드백</li>
+      <li><strong>부팅 완료 (RECEIVE_BOOT_COMPLETED):</strong> 일일 미션 알림</li>
+      <li><strong>알림 (POST_NOTIFICATIONS):</strong> 게임 알림 발송</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>📢 광고 (Google AdMob)</h2>
+    <p>본 앱은 Google AdMob을 통해 광고를 제공합니다. AdMob은 광고 맞춤화를 위해 광고 식별자 등의 데이터를 수집할 수 있습니다.</p>
+    <p>Google의 개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+    <p>AdMob 광고 설정: <a href="https://www.google.com/settings/ads" target="_blank">https://www.google.com/settings/ads</a></p>
+  </div>
+
+  <div class="section">
+    <h2>💾 데이터 저장 및 보안</h2>
+    <p>게임 진행 데이터(점수, 스테이지, 코인, 설정)는 사용자의 기기 내부 저장소에만 저장되며, 외부 서버로 전송되지 않습니다.</p>
+    <p>앱을 삭제하면 모든 게임 데이터가 삭제됩니다.</p>
+  </div>
+
+  <div class="section">
+    <h2>👶 아동 개인정보 보호</h2>
+    <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않습니다. 만 13세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 만약 보호자께서 자녀의 정보가 수집되었다고 판단되면 즉시 연락 주시기 바랍니다.</p>
+  </div>
+
+  <div class="section">
+    <h2>✉️ 문의</h2>
+    <p>개인정보 처리에 관한 문의사항은 아래로 연락 주세요:</p>
+    <p><strong>이메일:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>🔄 방침 변경</h2>
+    <p>본 개인정보처리방침은 변경될 수 있으며, 변경 시 본 페이지를 통해 공지합니다.</p>
+    <p><strong>최종 업데이트:</strong> 2025년 6월 7일</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ English -->
+<div id="lang-en" class="lang-section">
+
+  <div class="section">
+    <h2>📋 Privacy Policy</h2>
+    <p><strong>BubblePop! (뽁뽁이)</strong> ("the App") respects your privacy. This policy explains what information we collect and how we use it.</p>
+    <p><strong>Developer:</strong> Shin Wookjoong (Kowoo Co., Ltd.)<br>
+    <strong>Package:</strong> com.androidshin.bubblewrap<br>
+    <strong>Contact:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>📊 Information We Collect</h2>
+    <ul>
+      <li><strong>Advertising ID (GAID):</strong> Used by Google AdMob to serve relevant ads</li>
+      <li><strong>Device information:</strong> Android version, device model (for ad optimization)</li>
+      <li><strong>Game data:</strong> Scores, stages, settings (stored locally on device only, never transmitted)</li>
+      <li><strong>App usage data:</strong> Ad impressions and clicks (automatically collected by AdMob)</li>
+    </ul>
+    <div class="highlight">⚠️ We do NOT collect names, email addresses, phone numbers, location, or any other sensitive personal information.</div>
+  </div>
+
+  <div class="section">
+    <h2>📱 App Permissions</h2>
+    <ul>
+      <li><strong>INTERNET:</strong> Loading ads and leaderboard features</li>
+      <li><strong>ACCESS_NETWORK_STATE:</strong> Checking network connectivity</li>
+      <li><strong>VIBRATE:</strong> Haptic feedback during gameplay</li>
+      <li><strong>RECEIVE_BOOT_COMPLETED:</strong> Daily mission notifications</li>
+      <li><strong>POST_NOTIFICATIONS:</strong> Game notifications</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>📢 Advertising (Google AdMob)</h2>
+    <p>This app uses Google AdMob to display advertisements. AdMob may collect data such as advertising identifiers to personalize ads.</p>
+    <p>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+    <p>Ad Settings: <a href="https://www.google.com/settings/ads" target="_blank">https://www.google.com/settings/ads</a></p>
+  </div>
+
+  <div class="section">
+    <h2>💾 Data Storage &amp; Security</h2>
+    <p>All game progress data (scores, stages, coins, settings) is stored locally on your device only and is never transmitted to any external server.</p>
+    <p>Uninstalling the app will permanently delete all game data.</p>
+  </div>
+
+  <div class="section">
+    <h2>👶 Children's Privacy</h2>
+    <p>This app is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe your child has provided us with personal information, please contact us immediately.</p>
+  </div>
+
+  <div class="section">
+    <h2>✉️ Contact Us</h2>
+    <p><strong>Email:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>🔄 Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page.</p>
+    <p><strong>Last Updated:</strong> June 7, 2025</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ 日本語 -->
+<div id="lang-ja" class="lang-section">
+
+  <div class="section">
+    <h2>📋 プライバシーポリシー</h2>
+    <p><strong>プチプチ！(BubblePop!)</strong>（以下「アプリ」）は、ユーザーのプライバシーを大切にしています。</p>
+    <p><strong>開発者:</strong> Shin Wookjoong (Kowoo Co., Ltd.)<br>
+    <strong>パッケージ名:</strong> com.androidshin.bubblewrap<br>
+    <strong>お問い合わせ:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>📊 収集する情報</h2>
+    <ul>
+      <li><strong>広告ID (GAID):</strong> Google AdMobによる広告配信のために使用</li>
+      <li><strong>端末情報:</strong> Androidバージョン、端末モデル（広告最適化目的）</li>
+      <li><strong>ゲームデータ:</strong> スコア、ステージ、設定値（端末内にのみ保存、外部送信なし）</li>
+      <li><strong>アプリ使用データ:</strong> 広告表示・クリック統計（AdMobが自動収集）</li>
+    </ul>
+    <div class="highlight">⚠️ 本アプリは、氏名・メールアドレス・電話番号・位置情報などの個人情報を収集しません。</div>
+  </div>
+
+  <div class="section">
+    <h2>📢 広告（Google AdMob）</h2>
+    <p>本アプリはGoogle AdMobを使用して広告を表示します。</p>
+    <p>Googleプライバシーポリシー: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+  </div>
+
+  <div class="section">
+    <h2>✉️ お問い合わせ</h2>
+    <p><strong>メール:</strong> appshin@gmail.com</p>
+    <p><strong>最終更新日:</strong> 2025年6月7日</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ 中文 -->
+<div id="lang-zh" class="lang-section">
+
+  <div class="section">
+    <h2>📋 隐私政策</h2>
+    <p><strong>啵啵乐！(BubblePop!)</strong>（以下简称"应用"）尊重您的隐私。</p>
+    <p><strong>开发者:</strong> Shin Wookjoong (Kowoo Co., Ltd.)<br>
+    <strong>包名:</strong> com.androidshin.bubblewrap<br>
+    <strong>联系方式:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>📊 收集的信息</h2>
+    <ul>
+      <li><strong>广告标识符 (GAID):</strong> 用于通过Google AdMob提供广告</li>
+      <li><strong>设备信息:</strong> Android版本、设备型号（用于广告优化）</li>
+      <li><strong>游戏数据:</strong> 分数、关卡、设置（仅存储在设备本地，不传输至服务器）</li>
+      <li><strong>应用使用数据:</strong> 广告展示和点击统计（由AdMob自动收集）</li>
+    </ul>
+    <div class="highlight">⚠️ 本应用不收集姓名、电子邮件、电话号码、位置信息等个人敏感信息。</div>
+  </div>
+
+  <div class="section">
+    <h2>📢 广告（Google AdMob）</h2>
+    <p>本应用使用Google AdMob展示广告。</p>
+    <p>Google隐私政策: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+  </div>
+
+  <div class="section">
+    <h2>✉️ 联系我们</h2>
+    <p><strong>电子邮件:</strong> appshin@gmail.com</p>
+    <p><strong>最后更新:</strong> 2025年6月7日</p>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ Español -->
+<div id="lang-es" class="lang-section">
+
+  <div class="section">
+    <h2>📋 Política de Privacidad</h2>
+    <p><strong>BurbujaPop! (뽁뽁이)</strong> ("la App") respeta su privacidad.</p>
+    <p><strong>Desarrollador:</strong> Shin Wookjoong (Kowoo Co., Ltd.)<br>
+    <strong>Paquete:</strong> com.androidshin.bubblewrap<br>
+    <strong>Contacto:</strong> appshin@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h2>📊 Información que Recopilamos</h2>
+    <ul>
+      <li><strong>ID de publicidad (GAID):</strong> Usado por Google AdMob para mostrar anuncios</li>
+      <li><strong>Información del dispositivo:</strong> Versión de Android, modelo (para optimización de anuncios)</li>
+      <li><strong>Datos del juego:</strong> Puntuaciones, niveles, configuración (almacenados solo localmente)</li>
+      <li><strong>Datos de uso:</strong> Impresiones y clics en anuncios (recopilados automáticamente por AdMob)</li>
+    </ul>
+    <div class="highlight">⚠️ No recopilamos nombres, correos electrónicos, números de teléfono, ubicación ni ninguna información personal sensible.</div>
+  </div>
+
+  <div class="section">
+    <h2>📢 Publicidad (Google AdMob)</h2>
+    <p>Esta aplicación utiliza Google AdMob para mostrar anuncios.</p>
+    <p>Política de privacidad de Google: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+  </div>
+
+  <div class="section">
+    <h2>✉️ Contacto</h2>
+    <p><strong>Email:</strong> appshin@gmail.com</p>
+    <p><strong>Última actualización:</strong> 7 de junio de 2025</p>
+  </div>
+</div>
+
+<p class="updated">© 2025 Kowoo Co., Ltd. · com.androidshin.bubblewrap</p>
+
+</div>
+
+<script>
+function showLang(lang) {
+  document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
